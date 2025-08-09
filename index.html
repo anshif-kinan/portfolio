@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Anshif | Ethical Hacker</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+        body {
+            font-family: 'Share Tech Mono', monospace;
+            margin: 0;
+            background: linear-gradient(to right, #0f0f0f, #1a1a1a);
+            color: white;
+        }
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(0, 0, 0, 0.85);
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+        nav .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #00ff99;
+        }
+        nav .links a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        nav .links a:hover {
+            color: #00ff99;
+        }
+        section {
+            padding: 80px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 90vh;
+        }
+        .hero img {
+            max-width: 400px;
+            border-radius: 10px;
+        }
+
+        /* Glitch Effect */
+        .glitch {
+            font-size: 2.5rem;
+            font-weight: bold;
+            position: relative;
+            color: #00ff99;
+            text-transform: uppercase;
+        }
+        .glitch::before,
+        .glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            left: 0;
+            width: 100%;
+            background: transparent;
+            clip: rect(0, 0, 0, 0);
+        }
+        .glitch::before {
+            left: 2px;
+            text-shadow: -2px 0 red;
+            animation: glitch-anim 2s infinite linear alternate-reverse;
+        }
+        .glitch::after {
+            left: -2px;
+            text-shadow: -2px 0 blue;
+            animation: glitch-anim2 2s infinite linear alternate-reverse;
+        }
+        @keyframes glitch-anim {
+            0% { clip: rect(42px, 9999px, 44px, 0); }
+            5% { clip: rect(12px, 9999px, 16px, 0); }
+            10% { clip: rect(85px, 9999px, 90px, 0); }
+            15% { clip: rect(22px, 9999px, 28px, 0); }
+            20% { clip: rect(10px, 9999px, 14px, 0); }
+            25% { clip: rect(80px, 9999px, 84px, 0); }
+            30% { clip: rect(50px, 9999px, 54px, 0); }
+            35% { clip: rect(5px, 9999px, 10px, 0); }
+            40% { clip: rect(30px, 9999px, 34px, 0); }
+            100% { clip: rect(20px, 9999px, 24px, 0); }
+        }
+        @keyframes glitch-anim2 {
+            0% { clip: rect(12px, 9999px, 16px, 0); }
+            5% { clip: rect(42px, 9999px, 44px, 0); }
+            10% { clip: rect(50px, 9999px, 54px, 0); }
+            15% { clip: rect(30px, 9999px, 34px, 0); }
+            20% { clip: rect(80px, 9999px, 84px, 0); }
+            25% { clip: rect(5px, 9999px, 10px, 0); }
+            30% { clip: rect(85px, 9999px, 90px, 0); }
+            35% { clip: rect(10px, 9999px, 14px, 0); }
+            40% { clip: rect(22px, 9999px, 28px, 0); }
+            100% { clip: rect(42px, 9999px, 44px, 0); }
+        }
+
+        .typewriter {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .typewriter span {
+            color: #00ff99;
+        }
+        .skills, .services {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: #1f1f1f;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1 1 250px;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 0px 15px rgba(0,255,153,0.3);
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #111;
+            color: #777;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">Mohammed Anshif</div>
+        <div class="links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div>
+            <h1 class="glitch" data-text="Mohammed Anshif">Mohammed Anshif</h1>
+            <div class="typewriter">I'm an <span id="role"></span></div>
+            <p style="max-width:500px; margin-top: 15px;">
+                I’m a passionate ethical hacker and cybersecurity enthusiast dedicated to protecting systems, networks, and data from malicious threats.
+            </p>
+        </div>
+        <img src="logo.png.jpg" alt="Mohammed Anshif"> 
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I’m an ethical hacker with expertise in penetration testing, vulnerability assessment, and bug bounty hunting. 
+            My mission is to use hacking skills for good — securing the digital world one system at a time.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="card">Penetration Testing</div>
+            <div class="card">Vulnerability Assessment</div>
+            <div class="card">Bug Bounty Hunting</div>
+            <div class="card">Network Security</div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Services</h2>
+        <div class="services">
+            <div class="card">Web Application Security Testing</div>
+            <div class="card">Network Penetration Testing</div>
+            <div class="card">Security Awareness Training</div>
+            <div class="card">Consulting & Advisory</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:mohammedanshif714@gmail.com" style="color:#00ff99;">mohammedanshif714@gmail.com</a></p>
+        <p>GitHub: <a href="#" style="color:#00ff99;">github.com/anshif-kinan</a></p>
+        <p>LinkedIn: <a href="#" style="color:#00ff99;">linkedin.com/in/mohammed-anshif-981b39333</a></p>
+    </section>
+
+    <footer>
+        © 2025 Mohammed Anshif - Ethical Hacker
+    </footer>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({offset:0});
+
+        // Typewriter effect
+        const roles = ["Ethical Hacker", "Cybersecurity Analyst", "Penetration Tester", "Bug Bounty Hunter"];
+        let roleIndex = 0;
+        let charIndex = 0;
+        const typingSpeed = 100;
+        const erasingSpeed = 60;
+        const delayBetweenRoles = 1500;
+        const roleElement = document.getElementById("role");
+
+        function type() {
+            if (charIndex < roles[roleIndex].length) {
+                roleElement.textContent += roles[roleIndex].charAt(charIndex);
+                charIndex++;
+                setTimeout(type, typingSpeed);
+            } else {
+                setTimeout(erase, delayBetweenRoles);
+            }
+        }
+
+        function erase() {
+            if (charIndex > 0) {
+                roleElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+                charIndex--;
+                setTimeout(erase, erasingSpeed);
+            } else {
+                roleIndex = (roleIndex + 1) % roles.length;
+                setTimeout(type, typingSpeed);
+            }
+        }
+
+        document.addEventListener("DOMContentLoaded", () => {
+            if (roles.length) setTimeout(type, delayBetweenRoles);
+        });
+    </script>
+</body>
+</html>
